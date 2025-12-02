@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PG Admissions Form - DSU</title>
+    <link rel="stylesheet" href="pg-admission.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="header-container">
+        <h1 class="page-title">PG Admissions Application Form</h1>
+        <a href="index.html" class="home-btn">Home</a>
+    </div>
+
+    <!-- FORM CONTAINER -->
+    <div class="form-container">
+        <h2 class="form-heading">Postgraduate Program Application</h2>
+
+        <form class="pg-form">
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="input-group">
+                <label>Gender</label>
+                <select required>
+                    <option value="">-- Select Gender --</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Prefer not to say</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Date of Birth</label>
+                <input type="date" required>
+            </div>
+
+            <div class="input-group">
+                <label>Applying For (PG Program)</label>
+                <select required>
+                    <option value="">-- Select PG Program --</option>
+                    <option>MBA</option>
+                    <option>MCA</option>
+                    <option>M.Tech - CSE</option>
+                    <option>M.Tech - AI & ML</option>
+                    <option>M.Tech - Cyber Security</option>
+                    <option>M.Sc (Biochemistry)</option>
+                    <option>M.Sc (Biotechnology)</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Specialization / Preferred Branch</label>
+                <input type="text" placeholder="Ex: HR, Finance, Data Science, Networking, etc" required>
+            </div>
+
+            <div class="input-group">
+                <label>UG Degree</label>
+                <select required>
+                    <option value="">-- Select UG Degree --</option>
+                    <option>B.Tech</option>
+                    <option>B.Sc</option>
+                    <option>BCA</option>
+                    <option>BBA</option>
+                    <option>B.Com</option>
+                    <option>Any other Bachelor's Degree</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>UG Percentage / CGPA</label>
+                <input type="text" placeholder="Enter CGPA or % score" required>
+            </div>
+
+            <div class="input-group">
+                <label>Upload UG Marks Card (PDF)</label>
+                <input type="file" accept=".pdf" required>
+            </div>
+
+            <div class="input-group">
+                <label>Address</label>
+                <textarea placeholder="Enter your full address" rows="3" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit PG Application</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+/* HEADER */
+.header-container {
+    background: #0b2a78;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.page-title {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.home-btn {
+    background: #FFD700;
+    color: #0b2a78;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.home-btn:hover {
+    background: #e6c200;
+}
+
+/* STATS SECTION */
+.stats-section {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px 20px;
+    background: linear-gradient(to right, #0b2a78, #1e3fae);
+    color: white;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    text-align: center;
+    padding: 20px;
+    min-width: 200px;
+    transition: 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: scale(1.1);
+}
+
+.stat-box h2 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: #FFD700;
+}
+
+.stat-box p {
+    font-size: 16px;
+}
+
+/* ACHIEVEMENT CARDS */
+.achievements-wrapper {
+    width: 75%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.ach-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 6px solid #0b2a78;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+}
+
+.ach-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.18);
+}
+
+.ach-card h3 {
+    color: #0b2a78;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.ach-card p {
+    color: #333;
+    line-height: 1.6;
+}
+/* EXTRA CONTENT SECTION */
+.extra-content {
+    width: 75%;
+    margin: 60px auto;
+    padding: 30px;
+    background: #e6e6f6;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.section-heading {
+    font-size: 26px;
+    color: #0b2a78;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.extra-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    color: #2d2c2c;
+}
+
+.small-heading {
+    font-size: 20px;
+    color: #0b2a78;
+    margin: 25px 0 12px 0;
+    font-weight: 600;
+}
+
+.points-list {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.points-list li {
+    margin-bottom: 8px;
+    color: #444;
+}

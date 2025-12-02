@@ -1,0 +1,134 @@
+/* PAGE BASE */
+body {
+  background: #f6f9ff;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* HERO SECTION */
+.departments-hero {
+  background: linear-gradient(to right, #1e3a8a, #3b82f6);
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-left h1 {
+  font-size: 40px;
+  color: white;
+  margin: 0;
+}
+
+.hero-right .hero-btn {
+  padding: 8px 20px;
+  background: #facc15;
+  color: #1e293b;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.hero-right .hero-btn:hover {
+  background: #eab308;
+  color: white;
+}
+
+/* DEPARTMENTS CONTAINER */
+.departments-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+/* EACH DEPARTMENT BLOCK */
+.department-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.dept-text {
+  flex: 1;
+}
+
+.dept-text h2 {
+  font-size: 26px;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.dept-text p {
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* IMAGE BLOCK */
+.dept-img {
+  flex: 1;
+  text-align: right;
+}
+
+.dept-img img {
+  width: 90%;
+  max-width: 350px;
+  border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .department-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .dept-img {
+    text-align: center;
+  }
+
+  .dept-img img {
+    width: 70%;
+  }
+}
+
+/* DEPARTMENT ITEM */
+.department-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+  padding-left: 25px;
+}
+
+/* left yellow line */
+.department-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: #facc15;
+  border-radius: 3px;
+}
+
+/* section separator */
+.section-line {
+  width: 100%;
+  height: 2px;
+  background: #cbd5e1;
+  margin: 25px 0;
+  opacity: 0.5;
+}
+.dept-text h2 {
+  font-size: 26px;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}

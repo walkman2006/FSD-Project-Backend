@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Achievements | DSU</title>
+  <link rel="stylesheet" href="placements-achievements.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header-container">
+    <h1 class="page-title">Placement Achievements</h1>
+    <a href="index.html" class="home-btn">Home</a>
+</div>
+
+<!-- HERO STATS SECTION -->
+<section class="stats-section">
+
+    <div class="stat-box">
+        <h2 class="count" data-target="95">0</h2>
+        <p>Overall Placement Rate</p>
+    </div>
+
+    <div class="stat-box">
+        <h2 class="count" data-target="450">0</h2>
+        <p>Companies Visited</p>
+    </div>
+
+    <div class="stat-box">
+        <h2 class="count" data-target="12">0</h2>
+        <p>Highest Package (LPA)</p>
+    </div>
+
+    <div class="stat-box">
+        <h2 class="count" data-target="1500">0</h2>
+        <p>Offers Secured</p>
+    </div>
+
+</section>
+
+<!-- ACHIEVEMENTS CARDS -->
+<div class="achievements-wrapper">
+
+    <div class="ach-card">
+        <h3>Top Recruiters Participation</h3>
+        <p>Companies like Infosys, TCS, Wipro, IBM, HP, and Bosch consistently recruit DSU students.</p>
+    </div>
+
+    <div class="ach-card">
+        <h3>Multiple Dream Offers</h3>
+        <p>Students secure dream and super-dream offers with packages exceeding national averages.</p>
+    </div>
+
+    <div class="ach-card">
+        <h3>100+ Internship Opportunities</h3>
+        <p>Industry internships give students hands-on corporate exposure before placement season.</p>
+    </div>
+
+    <div class="ach-card">
+        <h3>Strong Industry Connections</h3>
+        <p>Collaborations with top companies ensure updated training and placement readiness.</p>
+    </div>
+
+</div>
+
+<!-- SCRIPT FOR NUMBER ANIMATION -->
+<script>
+    const counters = document.querySelectorAll('.count');
+    const speed = 50;
+
+    counters.forEach(counter => {
+        const animate = () => {
+            const target = +counter.getAttribute('data-target');
+            const value = +counter.innerText;
+
+            const increment = target / speed;
+
+            if(value < target) {
+                counter.innerText = Math.ceil(value + increment);
+                setTimeout(animate, 30);
+            } else {
+                counter.innerText = target;
+            }
+        };
+        animate();
+    });
+</script>
+<!-- ADDITIONAL PARAGRAPH CONTENT -->
+<div class="extra-content">
+    <h2 class="section-heading">Why DSU Stands Out in Placements</h2>
+
+    <p>
+        Dayananda Sagar University has consistently maintained an excellent placement track record by
+        combining academic excellence with industry-driven training. Our Placement Cell works
+        continuously to build strong partnerships with leading organizations and ensures students
+        receive personalized guidance throughout their placement journey.
+    </p>
+
+    <p>
+        DSU’s unique training methodology focuses on developing both technical and soft skills. 
+        Students undergo mock interviews, aptitude training, coding practice sessions, resume-building 
+        workshops, and domain-specific grooming to prepare them for real-world recruitment scenarios. 
+        Industry experts frequently conduct guest lectures to help students understand corporate 
+        expectations.
+    </p>
+
+    <h3 class="small-heading">Key Strengths of DSU Placements</h3>
+    <ul class="points-list">
+        <li>Dedicated placement team coordinating with over 450 national and international recruiters.</li>
+        <li>Domain-specific training sessions in engineering, management, commerce, and life sciences.</li>
+        <li>Career counseling and personalized skill assessments for every student.</li>
+        <li>Strong alumni network that helps boost industry connections and mentorship.</li>
+        <li>Internship-to-placement conversion opportunities with top-tier companies.</li>
+    </ul>
+
+    <p>
+        Each year, DSU records significant growth in both the number of visiting companies and the
+        quality of offers received. Our students consistently demonstrate strong performance in 
+        technical rounds, HR interviews, and problem-solving tests, making them highly sought-after
+        by employers.
+    </p>
+
+    <h3 class="small-heading">Commitment to Student Career Success</h3>
+    <p>
+        The Placement Cell is committed to empowering every student with the skills and confidence to 
+        build a successful career. Through continuous mentorship, training, and exposure to the latest 
+        industry trends, DSU ensures that students graduate with a competitive edge in the job market.
+    </p>
+</div>
+</body>
+</html>

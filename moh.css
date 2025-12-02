@@ -1,0 +1,1096 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+/* Custom styles for dropdowns */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: white;
+    z-index: 50;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    border-radius: 0.5rem;
+    min-width: 200px;
+}
+.dropdown-menu a {
+    padding: 0.75rem 1.5rem;
+    display: block;
+    color: #374151; /* gray-700 */
+}
+.dropdown-menu a:hover {
+    background-color: #f3f4f6; /* gray-100 */
+}
+/* Simple hero slider animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.hero-slide {
+    animation: fadeIn 1.5s ease-in-out;
+}
+/* Fixed apply buttons */
+.fixed-apply {
+    position: fixed;
+    right: -20px;
+    top: 50%;
+    transform: translateY(-50%) rotate(90deg);
+    transform-origin: bottom right;
+    z-index: 40;
+}
+.fixed-admission {
+    position: fixed;
+    left: -20px;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    transform-origin: bottom left;
+    z-index: 40;
+}
+
+
+
+/* styles.css */
+
+/* --- General Reset and Body Styles --- */
+body {
+    margin: 0;
+    padding: 20px; /* Padding for the entire container */
+    font-family: Arial, sans-serif;
+    background-color: #0c0c0d; /* Black background (for the container's background color) */
+    color: #fff; /* Default white text color */
+}
+
+/* The main container that holds all the columns */
+.footer-container {
+    background-color: #1a1a1a; /* Dark gray for the main content area */
+    padding: 40px;
+    display: grid;
+    /* Defines the column layout: 2 equal-width columns, one slightly larger, and a final column */
+    grid-template-columns: repeat(2, 1fr) 1.2fr 1.5fr; 
+    gap: 30px; /* Space between columns */
+}
+
+/* Styling for each major content column */
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Space between sections within a column */
+}
+
+/* Separator line styling (used for visual separation in the original image) */
+.section h3::after {
+    content: '';
+    display: block;
+    width: 60px; /* Length of the separator line */
+    height: 2px;
+    background-color: #ccc; /* Light gray line color */
+    margin-top: 5px;
+}
+
+/* --- Typography and Links --- */
+.section h3 {
+    font-size: 14px;
+    color: #e0b400; /* Gold/yellow color for headings */
+    text-transform: uppercase;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+}
+
+.section p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 5px 0;
+}
+
+/* Styling for lists of links */
+.section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.section li {
+    margin-bottom: 5px;
+}
+
+.section a {
+    color: #ccc; /* Light gray for regular links */
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+.section a:hover {
+    color: #fff; /* White on hover */
+}
+
+/* Highlighted text/link (e.g., the Medical Education Center link) */
+.highlight-link {
+    color: #e0b400 !important; /* Gold/yellow color for special links */
+    font-weight: bold;
+}
+
+/* Emphasized phone numbers/text */
+strong {
+    color: #fff;
+    font-weight: bold;
+}
+
+/* --- Logo and Main Title Section --- */
+.logo-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo-box img {
+    width: 80px; /* Size of the logo */
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.logo-box .main-title {
+    font-size: 14px;
+    color: #e0b400;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* --- Responsive Design (Optional, but good practice) --- */
+@media (max-width: 1200px) {
+    /* Stack columns on smaller screens */
+    .footer-container {
+        grid-template-columns: 1fr 1fr; /* Two columns on tablets/mid-size screens */
+    }
+}
+
+@media (max-width: 768px) {
+    /* Stack all columns on mobile screens */
+    .footer-container {
+        grid-template-columns: 1fr; /* Single column on mobile */
+        padding: 20px;
+    }
+}
+/* ================================
+   DARK SLATE MEGA MENU STYLE
+   ================================ */
+
+.university-menu {
+    background: #1e293b;           /* Slate-800 */
+    width: 320px;
+    padding: 12px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    overflow: hidden;
+}
+
+/* Menu Items */
+.university-menu a {
+    display: block;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e2e8f0;                /* Light gray text */
+    border-bottom: 1px solid #9f8700;
+    transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.university-menu a:hover {
+     background: rgba(255, 215, 0, 0.10); /* gold tint hover */
+    padding-left: 28px;                 /* Slide effect */
+}
+
+/* Remove last border */
+.university-menu a:last-child {
+    border-bottom: none;
+}
+
+/* Dropdown fade + slide animation */
+.group:hover .university-menu {
+    animation: darkSlateDrop 0.25s ease-out;
+}
+
+@keyframes darkSlateDrop {
+    0% {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ACADEMICS MEGA MENU */
+.academics-menu {
+    background: #1e293b;               /* dark-slate (same theme) */
+    width: 320px;
+    padding: 12px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    overflow: hidden;
+}
+
+/* Menu links */
+.academics-menu a {
+    display: block;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e2e8f0;                    /* Light grey text */
+    border-bottom:  1px solid #9f8700;   /* ⭐ BRIGHT GOLD LINE ⭐ */
+    transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.academics-menu a:hover {
+    background: rgba(255, 215, 0, 0.10); /* gold tint hover */
+    padding-left: 28px;                  /* slide effect */
+}
+
+/* Remove border on last item */
+.academics-menu a:last-child {
+    border-bottom: none;
+}
+
+/* Animation */
+.group:hover .academics-menu {
+    animation: goldMenuDrop 0.25s ease-out;
+}
+
+@keyframes goldMenuDrop {
+    0% {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ================================
+   ADMISSIONS MEGA MENU (FIXED)
+   ================================ */
+.admissions-menu {
+    background: #1e293b;   /* Dark slate */
+    width: 280px;
+    padding: 12px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+
+    /* FIX: allow submenu to expand outside */
+    overflow: visible !important;
+
+    /* FIX: ensure dropdown appears below nav */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 9999;
+}
+
+/* Admission menu items */
+.admissions-menu a {
+    display: block;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e2e8f0;
+    border-bottom: 1px solid #9f8700;
+    transition: all 0.25s ease;
+}
+
+.admissions-menu a:hover {
+    background: rgba(255, 215, 0, 0.10);
+    padding-left: 28px;
+}
+
+.admissions-menu a:last-child {
+    border-bottom: none;
+}
+
+/* Animation */
+.group:hover .admissions-menu {
+    animation: dropDownAdmissions 0.25s ease-out;
+}
+
+@keyframes dropDownAdmissions {
+    0% { opacity: 0; transform: translateY(-8px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ================================
+   SUB–SUB MENU (UG/PG/PhD)
+   ================================ */
+.submenu {
+    background: #102540;               /* dark DSU blue */
+    border-left: 3px solid #FFD700;    /* DSU yellow line */
+    position: absolute;
+    top: 0;
+    left: 100%;                        /* Opens to the right */
+    min-width: 200px;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s ease;
+
+    z-index: 99999;
+}
+
+.submenu li a {
+    display: block;
+    padding: 10px 18px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 1px solid #1e2a4d;
+}
+
+.submenu li a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Reveal submenu on hover */
+.group/sub:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ------------------------------------
+------------------------------------
+MEGA MENU TEMPLATE (International + Research) 
+---------------------------------------
+---------------------------------------*/
+.intl-menu, .research-menu {
+    background: #1e293b;
+    width: 300px;
+    padding: 10px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    overflow: hidden;
+}
+.intl-menu a, .research-menu a {
+    display: block;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e2e8f0;
+    border-bottom:  1px solid #9f8700; /* GOLD LINE */
+    transition: all 0.25s ease;
+}
+.intl-menu a:last-child, .research-menu a:last-child {
+    border-bottom: none;
+}
+.intl-menu a:hover, .research-menu a:hover {
+     background: rgba(255, 215, 0, 0.10);
+    padding-left: 28px;
+}
+.group:hover .intl-menu, .group:hover .research-menu {
+    animation: menuDrop 0.25s ease-out;
+}
+@keyframes menuDrop {
+    0% { opacity: 0; transform: translateY(-8px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+/*
+--------------------
+-------------------
+ INNOVATION MENU
+ ---------------------
+ --------------------- */
+.innovation-menu {
+    background: #1e293b;
+    width: 320px;
+    padding: 12px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+}
+
+.innovation-menu a {
+    display: block;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #f1f5f9;
+    border-bottom:  1px solid #9f8700; /* GOLDEN LINE */
+    transition: 0.25s;
+}
+
+.innovation-menu a:hover {
+    background: rgba(255, 215, 0, 0.10);
+    padding-left: 28px;
+}
+
+.innovation-menu a:last-child {
+    border-bottom: none;
+}
+
+.group:hover .innovation-menu {
+    animation: menuDrop 0.25s ease-out;
+}
+
+@keyframes menuDrop {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* ---------------------
+-----------------------
+PLACEMENT MENU
+---------------------------
+------------------------------ */
+.placement-menu {
+    background: #1e293b;
+    width: 320px;
+    padding: 12px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+}
+
+.placement-menu a {
+    display: block;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #f1f5f9;
+    border-bottom:  1px solid #9f8700; /* GOLDEN LINE */
+    transition: 0.25s;
+}
+
+.placement-menu a:hover {
+    background: rgba(255, 215, 0, 0.10);
+    padding-left: 28px;
+}
+
+.placement-menu a:last-child {
+    border-bottom: none;
+}
+
+.group:hover .placement-menu {
+    animation: menuDrop 0.25s ease-out;
+}
+/* ================================
+   NAAC MEGA MENU (Dark Slate + Gold)
+   ================================ */
+
+.naac-menu {
+    background: #1e293b;           /* Dark Slate */
+    width: 320px;
+    padding: 12px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    overflow: hidden;
+}
+
+/* Menu Items */
+.naac-menu a {
+    display: block;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e2e8f0;
+    border-bottom:  1px solid #9f8700;   /* Bright Gold */
+    transition: all 0.25s ease;
+}
+
+/* Hover Effect */
+.naac-menu a:hover {
+    background: rgba(255, 215, 0, 0.10);
+    padding-left: 28px;
+}
+
+/* Remove last border */
+.naac-menu a:last-child {
+    border-bottom: none;
+}
+
+/* Dropdown Animation */
+.group:hover .naac-menu {
+    animation: fadeDrop 0.25s ease-out;
+}
+
+@keyframes fadeDrop {
+    0% {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* =====================================
+   LIBRARY MEGA MENU (Dark Slate Theme)
+   ===================================== */
+
+.library-menu {
+    background: #1e293b;            /* Slate background */
+    width: 320px;
+    padding: 12px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    overflow: hidden;
+}
+
+.library-menu a {
+    display: block;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e2e8f0;
+    border-bottom:  1px solid #9f8700;   /* Gold divider */
+    transition: all 0.25s ease;
+}
+
+.library-menu a:hover {
+    background: rgba(255, 215, 0, 0.10);
+    padding-left: 28px;                 /* Slide right effect */
+}
+
+.library-menu a:last-child {
+    border-bottom: none;
+}
+
+.group:hover .library-menu {
+    animation: fadeDrop 0.25s ease-out;
+}
+
+@keyframes fadeDrop {
+    0% {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ================================
+   HOSTEL MEGA MENU (3 items)
+   ================================ */
+
+.hostel-menu {
+    background: #1e293b;                 /* Dark Slate */
+    width: 320px;
+    padding: 12px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    overflow: hidden;
+}
+
+.hostel-menu a {
+    display: block;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e2e8f0;
+    border-bottom:  1px solid #9f8700;    /* Bright Gold Line */
+    transition: all 0.25s ease;
+}
+
+.hostel-menu a:hover {
+    background: rgba(255, 215, 0, 0.10);
+    padding-left: 28px;
+}
+
+.hostel-menu a:last-child {
+    border-bottom: none;
+}
+
+/* Hover animation */
+.group:hover .hostel-menu {
+    animation: fadeDrop 0.25s ease-out;
+}
+
+@keyframes fadeDrop {
+    0% {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ================================
+   CONTACT MEGA MENU
+   ================================ */
+
+.contact-menu {
+    background: #1e293b;                 /* Dark Slate */
+    width: 300px;
+    padding: 12px 0;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    overflow: hidden;
+}
+
+.contact-menu a {
+    display: block;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e2e8f0;
+    border-bottom: 1px solid #facc15;     /* Bright Gold Line */
+    transition: all .25s ease;
+}
+
+.contact-menu a:hover {
+    background: rgba(255,255,255,0.08);
+    padding-left: 28px;
+}
+
+.contact-menu a:last-child {
+    border-bottom: none;
+}
+
+.group:hover .contact-menu {
+    animation: fadeDrop .25s ease-out;
+}
+
+@keyframes fadeDrop {
+    0% { opacity: 0; transform: translateY(-8px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+/* ABOUT DSU PAGE STYLING */
+.about-dsu-hero {
+    background-image: url('dsuaboutbanner.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 45vh;
+    position: relative;
+}
+
+.about-dsu-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+.about-dsu-content {
+    max-width: 900px;
+    margin: 40px auto;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #1e293b;
+}
+
+.about-dsu-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about-dsu-section {
+    margin-bottom: 30px;
+}
+
+.about-dsu-section h3 {
+    font-size: 22px;
+    color: #1e293b;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.about-dsu-section p {
+    color: #475569;
+}
+
+.about-dsu-highlight {
+    background: #f1f5f9;
+    padding: 18px 22px;
+    border-left: 4px solid #facc15;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+/* ============================================
+   LEADERSHIP PAGE STYLING
+   (Matches About DSU & Administration theme)
+   ============================================ */
+
+/* Page Header */
+.leadership-header {
+    background: #1e293b;          /* Dark slate */
+    color: #ffffff;
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 4px solid #facc15;   /* Gold underline */
+}
+
+.leadership-header h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.leadership-header p {
+    font-size: 18px;
+    opacity: 0.9;
+    margin-top: 10px;
+}
+
+/* Container */
+.leadership-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* Section Box */
+.leadership-section {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+}
+
+.leadership-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    border-left: 4px solid #facc15;
+    padding-left: 12px;
+    margin-bottom: 18px;
+}
+
+.leadership-section p {
+    font-size: 16px;
+    color: #475569;
+    line-height: 1.7;
+}
+
+/* Leadership Cards Grid */
+.leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* Individual Card */
+.leadership-card {
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    text-align: center;
+    padding: 24px;
+    transition: 0.25s ease;
+}
+
+.leadership-card:hover {
+    border-color: #facc15;
+    transform: translateY(-4px);
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Photo */
+.leadership-card img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 18px;
+    border: 3px solid #facc15; /* Golden border */
+}
+
+/* Title */
+.leadership-card h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* Subtitle */
+.leadership-card span {
+    display: block;
+    margin-top: 6px;
+    font-size: 15px;
+    color: #475569;
+}
+
+/* Divider */
+.leadership-divider {
+    border: 0;
+    border-top: 2px solid #facc15;
+    width: 90px;
+    margin: 40px auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .leadership-header h1 {
+        font-size: 32px;
+    }
+}
+/* Parent list item that contains submenu */
+.has-submenu {
+  position: relative;
+}
+
+/* Hidden submenu */
+.has-submenu .submenu {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  min-width: 220px;
+  background: #0c1b3a;
+  border-left: 2px solid #facc15;
+  display: none;
+  flex-direction: column;
+  padding: 0;
+  z-index: 9999;
+}
+
+.has-submenu .submenu li a {
+  padding: 12px 18px;
+  display: block;
+  color: white;
+  border-bottom: 1px solid #1e2a4d;
+  text-align: left;
+}
+
+.has-submenu .submenu li a:hover {
+  background: #1e3a8a;
+  color: #facc15;
+}
+
+/* SHOW SUBMENU ON HOVER */
+.has-submenu:hover .submenu {
+  display: block;
+}/* FORCE DSU BLUE GRADIENT FOR SUB-MEGAMENUS */
+.intl-menu .submenu,
+.admissions-menu .submenu,
+.has-submenu > .submenu {
+    background: linear-gradient(to bottom, #0b2a78, #1e3fae) !important;
+    border-left: 3px solid #facc15 !important; /* DSU yellow line */
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    z-index: 99999;
+}/* FIX: submenu inner box (UG/PG/PhD) — blue gradient + yellow line */
+.intl-menu .submenu,
+.admissions-menu .submenu,
+.has-submenu > .submenu {
+    background: linear-gradient(to bottom, #0b2a78, #1e3fae) !important; /* DSU gradient */
+    border-left: 4px solid #facc15 !important; /* DSU yellow line */
+    padding: 10px 0;
+    margin: 0;
+    list-style: none;
+    position: absolute;
+    left: 180px; /* ensures submenu opens to the right */
+    top: 0;
+    min-width: 200px;
+    z-index: 99999;
+}
+
+/* submenu link styling */
+.submenu li a {
+    display: block;
+    padding: 10px 18px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.submenu li a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+.admissions-menu .submenu {
+    top: 0 !important;
+    margin-top: 0 !important;
+    padding: 0 !important;
+}
+.admissions-menu .submenu {
+    background: #002b80; /* your blue color */
+    min-width: 220px;
+    border-left: 3px solid gold; /* your yellow border */
+}
+/* DSU Differentiator Cards */
+.dsu-card {
+    background: #bcc7e4;               /* Light blue background */
+    border-radius: 16px;               /* Smooth rounded corners */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+
+.dsu-card:hover {
+    background: #e5edff;               /* Slightly darker on hover */
+    transform: translateY(-8px);       /* Lift up */
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.dsu-card i {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.dsu-card:hover i {
+    color: #1e40af;                    /* Darker blue icon */
+    transform: scale(1.15);            /* Icon grows slightly */
+}
+/* Enhanced Announcement Cards */
+.announcement-box {
+    background:#bcc7e4;
+    border-radius: 16px;
+    padding: 24px;
+    transition: all 0.35s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.announcement-box:hover {
+    background: #e5edff; /* light blue hover */
+    transform: translateY(-8px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.15);
+}
+
+/* Animate the link arrow */
+.announcement-box a {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.announcement-box:hover a {
+    transform: translateX(4px);
+    color: #1e40af;
+}
+/* Fade-in animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s ease forwards;
+}
+
+/* Scroll reveal */
+.fade-in-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in-on-scroll.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Smooth hover shadow */
+.event-card {
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.event-card:hover {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transform: translateY(-3px);
+}
+/* Wrap cards to allow glow border */
+.leadership-card {
+    position: relative;
+    background: #ffffff;
+    color: #1e293b;
+    border-radius: 14px;
+    padding: 30px;
+    text-align: center;
+    transition: 0.35s ease;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    transform: translateY(0);
+    overflow: hidden;
+}
+
+/* Floating lift + shadow */
+.leadership-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+    border-color: transparent;
+}
+
+/* Gradient glow border effect */
+.leadership-card::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 16px;
+    background: linear-gradient(135deg,#3b82f6,#9333ea);
+    z-index: -1;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.leadership-card:hover::after {
+    opacity: 1;
+}
+
+/* Smooth image zoom */
+.leadership-card img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: 0.45s ease;
+}
+
+.leadership-card:hover img {
+    transform: scale(1.15);
+    filter: brightness(1.1);
+}
+.leadership-card {
+    position: relative;
+    background: #ffffff;
+    color: #1e293b;
+    border-radius: 14px;
+    padding: 30px;
+    text-align: center;
+    transition: 0.35s ease;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    transform: translateY(0);
+    overflow: hidden;
+}
+
+/* Floating lift + shadow */
+.leadership-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+    border-color: transparent;
+}
+
+/* Gradient glow border */
+.leadership-card::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 16px;
+    background: linear-gradient(135deg,#3b82f6,#9333ea);
+    z-index: -1;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.leadership-card:hover::after {
+    opacity: 1;
+}
+
+/* Image Zoom */
+.leadership-card img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: 0.45s ease;
+}
+
+.leadership-card:hover img {
+    transform: scale(1.15);
+    filter: brightness(1.1);
+}

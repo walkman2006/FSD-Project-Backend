@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programs Offered | Dayananda Sagar University</title>
+  <link rel="stylesheet" href="programs.css" />
+</head>
+<body>
+
+ <!-- HERO SECTION -->
+<section class="programs-hero" style="background-image: url('aicte-bg.jpg');">
+  <div class="hero-content">
+    <h1>Programs Offered</h1>
+    <a href="index.html" class="hero-btn">Home</a>
+  </div>
+</section>
+ <!-- WRAPPER FOR HEADING + FILTERS -->
+<div class="programs-header">
+  <div class="programs-filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="engineering">Engineering</button>
+    <button class="filter-btn" data-filter="science">Science</button>
+    <button class="filter-btn" data-filter="commerce">Commerce</button>
+    <button class="filter-btn" data-filter="pharmacy">Pharmacy</button>
+    <button class="filter-btn" data-filter="health">Health</button>
+  </div>
+</div>
+  <!-- PAGE CONTENT -->
+  <div class="programs-page">
+
+    <div class="programs-grid">
+
+      <!-- Engineering Programs -->
+      <div class="program-card engineering">
+        <h3>B.Tech – Computer Science & Engineering</h3>
+        <p>Core computing, systems, algorithms, and more.</p>
+      </div>
+
+      <div class="program-card engineering">
+        <h3>B.Tech – AI & Machine Learning</h3>
+        <p>Artificial intelligence, deep learning, and ML systems.</p>
+      </div>
+
+      <div class="program-card engineering">
+        <h3>B.Tech – Data Science</h3>
+        <p>Data analytics, big data, and statistical modeling.</p>
+      </div>
+
+      <div class="program-card engineering">
+        <h3>B.Tech – Cyber Security</h3>
+        <p>Security protocols, ethical hacking, and threat analysis.</p>
+      </div>
+
+      <div class="program-card engineering">
+        <h3>B.Tech – Mechanical Engineering</h3>
+        <p>Design, manufacturing, and thermal systems.</p>
+      </div>
+
+      <div class="program-card engineering">
+        <h3>M.Tech – Computer Science & Engineering</h3>
+        <p>Advanced computing, AI, algorithms, and research.</p>
+      </div>
+
+      <div class="program-card engineering">
+        <h3>M.Tech – AI & Data Science</h3>
+        <p>Machine learning, data mining, and intelligent systems.</p>
+      </div>
+
+      <div class="program-card engineering">
+        <h3>M.Tech – Design Engineering</h3>
+        <p>Product development, CAD, and systems design.</p>
+      </div>
+
+      <div class="program-card engineering">
+        <h3>M.Tech – Embedded Systems</h3>
+        <p>Microcontrollers, IoT, and real-time systems.</p>
+      </div>
+
+      <div class="program-card engineering">
+        <h3>MCA – Master of Computer Applications</h3>
+        <p>Software, applications, and enterprise systems.</p>
+      </div>
+
+      <!-- Science Programs -->
+      <div class="program-card science">
+        <h3>B.Sc – Biotechnology / Biochemistry / Genetics</h3>
+        <p>Molecules, genetic engineering, microbiology, and more.</p>
+      </div>
+
+      <div class="program-card science">
+        <h3>B.Sc – Data Science / Cyber Security</h3>
+        <p>Biological data science or security-focused science education.</p>
+      </div>
+
+      <div class="program-card science">
+        <h3>M.Sc – Biotechnology / Microbiology / Biochemistry</h3>
+        <p>Research, development, and advanced life sciences.</p>
+      </div>
+
+      <div class="program-card science">
+        <h3>M.Sc – Genetics & Life Sciences</h3>
+        <p>Molecular biology, genomics, and genetic engineering.</p>
+      </div>
+
+      <!-- Commerce Programs -->
+      <div class="program-card commerce">
+        <h3>B.Com – Commerce & Management</h3>
+        <p>Accounting, business strategy, and financial management.</p>
+      </div>
+
+      <div class="program-card commerce">
+        <h3>MBA – Business Administration</h3>
+        <p>Leadership, strategy, and business innovation.</p>
+      </div>
+
+      <!-- Pharmacy Programs -->
+      <div class="program-card pharmacy">
+        <h3>B.Pharm / M.Pharm / Pharm.D</h3>
+        <p>Pharmaceutical sciences, research, and clinical pharmacy.</p>
+      </div>
+
+      <!-- Health Programs -->
+      <div class="program-card health">
+        <h3>BPT / MPT – Physiotherapy</h3>
+        <p>Human physiotherapy, rehabilitation, and movement sciences.</p>
+      </div>
+
+      <div class="program-card health">
+        <h3>B.A. LL.B / B.B.A. LL.B / LL.B</h3>
+        <p>Legal education with business and management integration.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JS for Filter Tabs -->
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const programCards = document.querySelectorAll('.program-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+        programCards.forEach(card => {
+          if(filter === 'all') {
+            card.style.display = 'block';
+          } else {
+            card.style.display = card.classList.contains(filter) ? 'block' : 'none';
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

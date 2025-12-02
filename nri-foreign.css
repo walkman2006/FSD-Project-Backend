@@ -1,0 +1,102 @@
+/* ================================
+   TOP HEADER BAR (Blue + Gold)
+================================ */
+.header-container {
+    background: #0b2a78;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.page-title {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.home-btn {
+    background: #FFD700;
+    color: #0b2a78;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.home-btn:hover {
+    background: #e6c200;
+}
+
+/* ================================
+   CONTENT WRAPPER
+================================ */
+.content-wrapper {
+    width: 75%;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+}
+
+.section-title {
+    font-size: 22px;
+    color: #0b2a78;
+    font-weight: bold;
+    border-left: 6px solid #FFD700;
+    padding-left: 15px;
+    margin-bottom: 15px;
+}
+
+.section-desc {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* ================================
+   INFO BOXES
+================================ */
+.info-box {
+    background: #f8f9fc;
+    padding: 25px;
+    border-left: 5px solid #0b2a78;
+    border-radius: 6px;
+    margin-bottom: 30px;
+}
+
+.info-box h3 {
+    margin-bottom: 15px;
+    color: #0b2a78;
+    font-size: 18px;
+}
+
+.info-box ul li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* ================================
+   APPLY BUTTON BOX
+================================ */
+.apply-box {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.apply-btn {
+    background: #0b2a78;
+    padding: 14px 24px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 6px;
+    transition: 0.25s;
+}
+
+.apply-btn:hover {
+    background: #002060;
+}

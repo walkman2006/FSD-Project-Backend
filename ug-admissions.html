@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UG Admissions - DSU</title>
+    <link rel="stylesheet" href="admission-form.css">
+</head>
+<body>
+
+    <div class="header-container">
+        <h1 class="page-title">Undergraduate Admissions</h1>
+        <a href="index.html" class="home-btn">Home</a>
+    </div>
+
+    <div class="form-container">
+        <h2 class="form-heading">UG Application Form</h2>
+
+        <form class="admission-form" action="/submitUG" method="POST" enctype="multipart/form-data">
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" name="fullName" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" name="email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" name="phone" required>
+            </div>
+
+            <div class="input-group">
+                <label>Date of Birth</label>
+                <input type="date" name="dob" required>
+            </div>
+
+            <div class="input-group">
+                <label>Select UG Course</label>
+                <select name="course" required>
+                    <option>B.Tech – CSE</option>
+                    <option>B.Tech – ECE</option>
+                    <option>BBA</option>
+                    <option>BCA</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Gender</label>
+                <select name="gender" required>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Address</label>
+                <textarea name="address" rows="3" required></textarea>
+            </div>
+
+            <div class="input-group">
+                <label>Upload Document (PDF/JPG)</label>
+                <input type="file" name="document" accept=".pdf,.jpg,.jpeg,.png">
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Application</button>
+        </form>
+    </div>
+<script>
+document.querySelector(".admission-form").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const form = document.querySelector(".admission-form");
+    const formData = new FormData(form);   // handles text + file
+
+    const response = await fetch("http://localhost:3000/ug", {
+        method: "POST",
+        body: formData   // important: NO header, NO JSON
+    });
+
+    const result = await response.json();
+    alert(result.message);
+});
+</script>
+</body>
+</html>

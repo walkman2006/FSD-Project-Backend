@@ -1,0 +1,146 @@
+/* HERO SECTION */
+.curriculum-hero {
+  background: linear-gradient(to right, #1e3a8a, #3b82f6);
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-left h1 {
+  font-size: 40px;
+  color: white;
+  margin: 0;
+}
+
+.hero-right .hero-btn {
+  padding: 8px 20px;
+  background: #facc15;
+  color: #1e293b;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.hero-right .hero-btn:hover {
+  background: #eab308;
+  color: white;
+}
+
+/* PAGE CONTAINER */
+.curriculum-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* CONTENT BLOCKS */
+.curriculum-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.curriculum-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: #facc15;
+  border-radius: 3px;
+}
+
+.curriculum-text h2 {
+  font-size: 26px;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.curriculum-text p {
+  color: #334155;
+  line-height: 1.6;
+}
+
+/* IMAGES */
+.curriculum-img img {
+  width: 260px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* SEPARATION LINE */
+.section-line {
+  width: 100%;
+  height: 2px;
+  background: #cbd5e1;
+  margin: 25px 0;
+  opacity: 0.5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .curriculum-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .curriculum-img img {
+    width: 100%;
+  }
+}
+/* MAIN WRAPPER */
+.curriculum-wrapper {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 30px;
+}
+
+/* INTRO: IMAGE ON RIGHT + TEXT LEFT */
+.curriculum-intro {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.intro-text h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+.intro-text p {
+  line-height: 1.6;
+  color: #334155;
+}
+
+.intro-img img {
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+/* SECTION DIVIDER */
+.section-line {
+  height: 3px;
+  background: #facc15;
+  width: 100%;
+  margin: 35px 0;
+  border-radius: 4px;
+}
+
+/* CONTENT SECTIONS */
+.curriculum-section h2 {
+  font-size: 24px;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.curriculum-section p {
+  color: #334155;
+  line-height: 1.7;
+}
