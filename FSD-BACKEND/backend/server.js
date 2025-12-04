@@ -11,23 +11,21 @@ const app = express();
 // CORS
 app.use(cors());
 app.use(express.json());
-app.use("/uploads", express.static("uploads"));
+app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
-// MongoDB connection (already working)
+// MongoDB connection
 mongoose.connect("mongodb://localhost:27017/yourdbname");
 
 // File storage using multer
 const storage = multer.diskStorage({
-    destination: "./uploads",
+    destination: path.join(__dirname, "uploads"),
     filename: (req, file, cb) => {
         cb(null, Date.now() + "-" + file.originalname);
     }
 });
 const upload = multer({ storage });
 
-// ---------------------
-//   UG FORM ROUTE
-// ---------------------
+// UG FORM ROUTE
 app.post("/ug", upload.single("document"), async (req, res) => {
     try {
         const newUG = new UGAdmission({
@@ -50,8 +48,9 @@ app.post("/ug", upload.single("document"), async (req, res) => {
     }
 });
 
-// -----------------------
+// PORT for local + render deployment
+const PORT = process.env.PORT || 3000;
 
-app.listen(3000, () => {
-    console.log("Server running at http://localhost:3000");
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
 });
