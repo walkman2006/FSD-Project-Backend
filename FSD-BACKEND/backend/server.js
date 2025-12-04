@@ -1,0 +1,57 @@
+const express = require("express");
+const cors = require("cors");
+const mongoose = require("mongoose");
+const multer = require("multer");
+const path = require("path");
+
+const UGAdmission = require("./models/UGAdmission");
+
+const app = express();
+
+// CORS
+app.use(cors());
+app.use(express.json());
+app.use("/uploads", express.static("uploads"));
+
+// MongoDB connection (already working)
+mongoose.connect("mongodb://localhost:27017/yourdbname");
+
+// File storage using multer
+const storage = multer.diskStorage({
+    destination: "./uploads",
+    filename: (req, file, cb) => {
+        cb(null, Date.now() + "-" + file.originalname);
+    }
+});
+const upload = multer({ storage });
+
+// ---------------------
+//   UG FORM ROUTE
+// ---------------------
+app.post("/ug", upload.single("document"), async (req, res) => {
+    try {
+        const newUG = new UGAdmission({
+            fullName: req.body.fullName,
+            email: req.body.email,
+            phone: req.body.phone,
+            dob: req.body.dob,
+            course: req.body.course,
+            gender: req.body.gender,
+            address: req.body.address,
+            document: req.file ? req.file.filename : null
+        });
+
+        await newUG.save();
+
+        res.json({ message: "UG Application submitted successfully!" });
+    } catch (err) {
+        console.log(err);
+        res.status(500).json({ message: "Error submitting form" });
+    }
+});
+
+// -----------------------
+
+app.listen(3000, () => {
+    console.log("Server running at http://localhost:3000");
+});
